@@ -1,0 +1,21 @@
+{
+  "name": "나의 시대별 사진",
+  "short_name": "시대별 사진",
+  "description": "사진을 업로드하여 시간 여행을 떠나보세요! AI를 통해 1940년대부터 미래 2030년대까지 상징적인 스타일로 재탄생한 당신의 모습을 확인하세요.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#1e293b",
+  "theme_color": "#1e293b",
+  "icons": [
+    {
+      "src": "/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
